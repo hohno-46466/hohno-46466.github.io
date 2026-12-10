@@ -19,7 +19,8 @@ final String MQTThost = "mqtt://broker.emqx.io";
 
 // MQTT topic
 // final String MQTTtopic = "mgws2508-S999/pseudoBob99";
-final String MQTTtopic = "uci/carol/test123";
+// final String MQTTtopic = "uci/carol/test123";
+final String MQTTtopic = "mgws/s12345/test123";
 
 // MQTT library
 import mqtt.*;
