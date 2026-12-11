@@ -10,6 +10,7 @@
 // Previous version: 2025-03-09(Sun) 20:12 JST / 2025-03-09(Sun) 11:12 UTC by @hohno_at_kuimc
 // Previous version: 2025-07-11(Fri) 08:26 JST / 2025-07-10(Thu) 23:26 UTC
 // Last update: 2025-08-10(Sun) 16:20 JST / 2025-08-10(Sun) 07:20 UTC
+// Last update: 2026-12-11(Fri) 09:08 JST / 2026-12-11(Fri) 00:08 UTC
 
 // -----------------------------------------------------------------------------
 
@@ -48,7 +49,8 @@ final String MQTThost = "mqtt://broker.emqx.io";
 // final String MQTTtopic = "mgws2507-999/pseudoBob1";
 // final String MQTTtopic = "mgws25Q2-S999/pseudoBob1";
 // final String MQTTtopic = "mgws2508-S999/pseudoBob99";
-final String MQTTtopic = "uci/carol/test1211-3";
+// final String MQTTtopic = "uci/carol/test1211-3";
+final String MQTTtopic = "mgws/s12345/test123";
 
 // Prepare MQTT class object
 import mqtt.*;
