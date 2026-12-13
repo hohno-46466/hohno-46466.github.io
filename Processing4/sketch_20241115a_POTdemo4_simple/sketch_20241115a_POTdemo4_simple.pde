@@ -5,6 +5,7 @@
 // This version just subscribes MQTT and prints messages to the console.
 //
 // First version: 2025-11-20(Thu) 17:19 JST / 2025-11-20(Thu) 08:19 UTC
+// Last update: 2026-12-11(Fri) 08:44 JST / 2026-12-10(Thu) 23:44 UTC
 
 // -----------------------------------------------------------------------------
 

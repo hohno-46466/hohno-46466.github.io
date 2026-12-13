@@ -8,7 +8,8 @@
 // Previous version: Thu Aug 31 03:40:37 ADT 2023 by @hohno_at_kuimc
 // Previous version: Fri Nov 15 07:18:48 AST 2024 by @hohno_at_kuimc
 // Previous version: 2025-03-09(Sun) 20:12 JST / 2025-03-09(Sun) 11:12 UTC by @hohno_at_kuimc
-// Last update: 2025-07-11(Fri) 08:26 JST / 2025-07-10(Thu) 23:26 UTC
+// Prev update: 2025-07-11(Fri) 08:26 JST / 2025-07-10(Thu) 23:26 UTC
+// Last update: 2026-12-11(Fri) 08:43 JST / 2026-12-10(Thu) 23:43 UTC
 
 // -----------------------------------------------------------------------------
 
